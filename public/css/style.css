@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background:linear-gradient(135deg, #ff6118, #ff5b5b);
+    color:#333;
+    padding: 20px;
+  }
+  
+  header {
+    background: linear-gradient(90deg, #ff0055, #ff701d);;
+    color: rgb(255, 253, 253);
+    padding: 1em;
+    border-radius: 10px;
+  }
+  
+  nav a {
+    color: rgb(99, 2, 2);
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  main {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
